@@ -1,0 +1,23 @@
+image: node:lts
+
+pages:
+  stage: deploy
+  cache:
+    key:
+      files:
+        - package-lock.json
+      prefix: npm
+    paths:
+      - node_modules/
+  script:
+    - npm install
+    - npm run build
+    - cp -a dist/. public/
+    # Map all paths to index.html to prevent 404s on refreshing
+    # https://docs.gitlab.com/user/project/pages/redirects/#rewrite-all-requests-to-a-root-indexhtml
+    - echo '/* /index.html 200' > public/_redirects
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_REF_NAME == $CI_DEFAULT_BRANCH
