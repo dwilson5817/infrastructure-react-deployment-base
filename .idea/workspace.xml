@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="a61e0b89-37e8-43b4-b9c2-eed65567f283" name="Changes" comment="feat(ci): add GitLab Pages deployment pipeline for React projects&#10;&#10;Add a basic GitLab CI/CD template which deploys a React app to GitLab&#10;pages.  This includes a fix where refreshing SPAs would show a 404.">
-      <change afterPath="$PROJECT_DIR$/.gitlab-ci.yml" afterDir="false" />
+    <list default="true" id="a61e0b89-37e8-43b4-b9c2-eed65567f283" name="Changes" comment="feat(ci): add release creation job to GitLab pipeline&#10;&#10;Introduce a new job in .gitlab-ci.yml for creating tagged releases.">
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -83,7 +87,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1756650325510</updated>
-      <workItem from="1756650333108" duration="472000" />
+      <workItem from="1756650333108" duration="781000" />
     </task>
     <task id="LOCAL-00001" summary="chore(init): create empty InteliJ project&#10;&#10;Create an empty project and generate IntelliJ project files.">
       <option name="closed" value="true" />
@@ -109,7 +113,15 @@
       <option name="project" value="LOCAL" />
       <updated>1756650734467</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="feat(ci): add release creation job to GitLab pipeline&#10;&#10;Introduce a new job in .gitlab-ci.yml for creating tagged releases.">
+      <option name="closed" value="true" />
+      <created>1756650832784</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1756650832784</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -119,7 +131,8 @@
     <MESSAGE value="chore(init): create empty InteliJ project&#10;&#10;Create an empty project and generate IntelliJ project files." />
     <MESSAGE value="chore(config): enable commit message inspections&#10;&#10;Update vcs.xml to enable commit message inspections" />
     <MESSAGE value="feat(ci): add GitLab Pages deployment pipeline for React projects&#10;&#10;Add a basic GitLab CI/CD template which deploys a React app to GitLab&#10;pages.  This includes a fix where refreshing SPAs would show a 404." />
-    <option name="LAST_COMMIT_MESSAGE" value="feat(ci): add GitLab Pages deployment pipeline for React projects&#10;&#10;Add a basic GitLab CI/CD template which deploys a React app to GitLab&#10;pages.  This includes a fix where refreshing SPAs would show a 404." />
+    <MESSAGE value="feat(ci): add release creation job to GitLab pipeline&#10;&#10;Introduce a new job in .gitlab-ci.yml for creating tagged releases." />
+    <option name="LAST_COMMIT_MESSAGE" value="feat(ci): add release creation job to GitLab pipeline&#10;&#10;Introduce a new job in .gitlab-ci.yml for creating tagged releases." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
