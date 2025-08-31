@@ -1,4 +1,4 @@
-# CDK Deployment Base
+# React Deployment Base
 
 ![Pipeline status badge](https://gitlab.dylanw.dev/infrastructure/react-deployment-base/badges/main/pipeline.svg)
 
